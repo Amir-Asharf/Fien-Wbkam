@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "827240420568",
+    "project_id": "feinwbkam-1e708",
+    "storage_bucket": "feinwbkam-1e708.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:827240420568:android:3ee723ac7af1a4a6e373ad",
+        "android_client_info": {
+          "package_name": "com.shebin_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGzejvYSwubdXupm30cwuQOnLNze_BULE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

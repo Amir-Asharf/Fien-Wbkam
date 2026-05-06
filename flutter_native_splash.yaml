@@ -1,0 +1,42 @@
+flutter_native_splash:
+  # ══════════════════════════════════════════════════════════════════
+  # PROFESSIONAL NATIVE SPLASH SCREEN - Rust & Coffee Theme
+  # ══════════════════════════════════════════════════════════════════
+  
+  # Main splash image (centered logo)
+  image: assets/images/app_logo.png
+  
+  # Dark coffee background to match app theme
+  color: "1B1616"
+  
+  # Make it fullscreen for immersive experience
+  fullscreen: true
+  
+  # ══════════════════════════════════════════════════════════════════
+  # ANDROID SPECIFIC SETTINGS
+  # ══════════════════════════════════════════════════════════════════
+  
+  android: true
+  
+  # Android 12+ specific settings (uses adaptive icon style)
+  android_12:
+    # Icon displayed in center
+    image: assets/images/app_logo.png
+    
+    # Icon background color (the circle behind the icon)
+    icon_background_color: "241D1D"
+    
+    # Screen background color
+    color: "1B1616"
+  
+  # ══════════════════════════════════════════════════════════════════
+  # iOS SPECIFIC SETTINGS
+  # ══════════════════════════════════════════════════════════════════
+  
+  ios: true
+  
+  # ══════════════════════════════════════════════════════════════════
+  # WEB SPECIFIC SETTINGS
+  # ══════════════════════════════════════════════════════════════════
+  
+  web: false
